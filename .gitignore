@@ -1,0 +1,111 @@
+# === ARCHIVOS SENSIBLES ===
+.env
+*.env
+.env.local
+.env.production
+
+# === DATOS DEL BOT ===
+*.json
+!package.json
+!package-lock.json
+!tsconfig.json
+
+# === LOGS ===
+*.log
+logs/
+*.log.*
+
+# === CACHE Y TEMPORALES ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# === ENTORNOS VIRTUALES ===
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# === IDEs Y EDITORES ===
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# === BACKUPS Y TEMPORALES ===
+backups/
+temp/
+tmp/
+*.bak
+*.tmp
+*.temp
+
+# === ARCHIVOS DE SISTEMA ===
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# === ARCHIVOS DE CONFIGURACIÓN LOCAL ===
+config.local.py
+settings.local.py
+
+# === ARCHIVOS DE PRUEBA ===
+test_*.py
+*_test.py
+tests/
+.pytest_cache/
+
+# === ARCHIVOS DE COBERTURA ===
+.coverage
+htmlcov/
+.tox/
+.coverage.*
+coverage.xml
+*.cover
+.hypothesis/
+
+# === ARCHIVOS DE DOCUMENTACIÓN GENERADA ===
+docs/_build/
+site/
+
+# === ARCHIVOS DE DEPLOYMENT ===
+*.tar.gz
+*.zip
+*.rar
+
+# === ARCHIVOS ESPECÍFICOS DE DISCORD ===
+discord_bot.log
+bot_data/
+user_data/
+
+# === ARCHIVOS DE MONITOREO ===
+monitoring/
+metrics/
+stats/ 

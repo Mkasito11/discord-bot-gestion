@@ -1,0 +1,25 @@
+# === DEPENDENCIAS PRINCIPALES ===
+discord.py==2.3.2
+flask==3.0.0
+python-dotenv==1.0.0
+
+# === DEPENDENCIAS ADICIONALES ===
+# Para mejor manejo de tipos
+typing-extensions==4.8.0
+
+# Para logging mejorado
+colorlog==6.7.0
+
+# Para validación de datos
+pydantic==2.5.0
+
+# Para manejo de fechas mejorado
+python-dateutil==2.8.2
+
+# Para compresión de archivos (opcional)
+gzip==1.0.0
+
+# === DEPENDENCIAS DE DESARROLLO (OPCIONALES) ===
+# black==23.11.0  # Formateador de código
+# flake8==6.1.0   # Linter
+# pytest==7.4.3   # Testing 
